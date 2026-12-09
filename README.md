@@ -14,7 +14,7 @@ A Wi-Fi password joke with a turn: the password itself is the word 'incorrect', 
 
 ## Why it works
 
-The setup promises a normal password story and the punchline snaps it sideways: the password is literally 'incorrect', so every wrong guess gets confirmed by the router instead of rejected. The joke turns on the password itself, it is repeatable in one breath, and anyone who has ever typed a password wrong three times in a row has lived the setup.
+The setup promises a normal password story and the punchline snaps it sideways: the password is literally 'incorrect', so every wrong guess gets confirmed by the router instead of rejected. The joke turns entirely on the password itself — one word does all the work — and it is repeatable in a single breath.
 
 ## Running it
 
